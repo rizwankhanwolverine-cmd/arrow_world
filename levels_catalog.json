@@ -1,0 +1,101 @@
+{
+  "version": "1.0.0",
+  "levels": [
+    {
+      "level_id": 1,
+      "shape_name": "Tutorial 1",
+      "grid_width": 5, "grid_height": 5,
+      "lines": [
+        { "line_id": "l1", "color_hex": "#FF3B30", "head_direction": "right", "path": [ {"x": 3, "y": 2}, {"x": 2, "y": 2}, {"x": 1, "y": 2} ] }
+      ]
+    },
+    {
+      "level_id": 2,
+      "shape_name": "Tutorial 2",
+      "grid_width": 5, "grid_height": 5,
+      "lines": [
+        { "line_id": "l1", "color_hex": "#FF3B30", "head_direction": "right", "path": [ {"x": 3, "y": 1}, {"x": 2, "y": 1}, {"x": 1, "y": 1} ] },
+        { "line_id": "l2", "color_hex": "#007AFF", "head_direction": "down", "path": [ {"x": 2, "y": 4}, {"x": 2, "y": 3} ] }
+      ]
+    },
+    {
+      "level_id": 3,
+      "shape_name": "The Intersection",
+      "grid_width": 6, "grid_height": 6,
+      "lines": [
+        { "line_id": "blue_blocker", "color_hex": "#007AFF", "head_direction": "up", "path": [ {"x": 3, "y": 2}, {"x": 3, "y": 3}, {"x": 3, "y": 4} ] },
+        { "line_id": "red_blocked", "color_hex": "#FF3B30", "head_direction": "right", "path": [ {"x": 2, "y": 3}, {"x": 1, "y": 3} ] }
+      ]
+    },
+    {
+      "level_id": 4,
+      "shape_name": "Three Way",
+      "grid_width": 6, "grid_height": 6,
+      "lines": [
+        { "line_id": "green_out", "color_hex": "#34C759", "head_direction": "down", "path": [ {"x": 4, "y": 4}, {"x": 4, "y": 3} ] },
+        { "line_id": "red_blocked", "color_hex": "#FF3B30", "head_direction": "right", "path": [ {"x": 3, "y": 3}, {"x": 2, "y": 3} ] },
+        { "line_id": "blue_blocked", "color_hex": "#007AFF", "head_direction": "up", "path": [ {"x": 3, "y": 2}, {"x": 3, "y": 1} ] }
+      ]
+    },
+    {
+      "level_id": 5,
+      "shape_name": "Corner Trap",
+      "grid_width": 6, "grid_height": 6,
+      "lines": [
+        { "line_id": "yellow", "color_hex": "#FFCC00", "head_direction": "right", "path": [ {"x": 4, "y": 2}, {"x": 3, "y": 2}, {"x": 3, "y": 3} ] },
+        { "line_id": "purple", "color_hex": "#AF52DE", "head_direction": "down", "path": [ {"x": 2, "y": 3}, {"x": 2, "y": 2} ] }
+      ]
+    },
+    {
+      "level_id": 6,
+      "shape_name": "Boxed In",
+      "grid_width": 7, "grid_height": 7,
+      "lines": [
+        { "line_id": "top", "color_hex": "#FF3B30", "head_direction": "up", "path": [ {"x": 3, "y": 1}, {"x": 3, "y": 2} ] },
+        { "line_id": "bottom", "color_hex": "#007AFF", "head_direction": "down", "path": [ {"x": 3, "y": 5}, {"x": 3, "y": 4} ] },
+        { "line_id": "mid", "color_hex": "#34C759", "head_direction": "right", "path": [ {"x": 4, "y": 3}, {"x": 3, "y": 3}, {"x": 2, "y": 3} ] }
+      ]
+    },
+    {
+      "level_id": 7,
+      "shape_name": "Double Intersect",
+      "grid_width": 7, "grid_height": 7,
+      "lines": [
+        { "line_id": "v1", "color_hex": "#007AFF", "head_direction": "down", "path": [ {"x": 2, "y": 5}, {"x": 2, "y": 4}, {"x": 2, "y": 3} ] },
+        { "line_id": "v2", "color_hex": "#AF52DE", "head_direction": "down", "path": [ {"x": 4, "y": 5}, {"x": 4, "y": 4}, {"x": 4, "y": 3} ] },
+        { "line_id": "h1", "color_hex": "#FF3B30", "head_direction": "right", "path": [ {"x": 3, "y": 4}, {"x": 2, "y": 4}, {"x": 1, "y": 4} ] }
+      ]
+    },
+    {
+      "level_id": 8,
+      "shape_name": "Spiral Out",
+      "grid_width": 7, "grid_height": 7,
+      "lines": [
+        { "line_id": "l1", "color_hex": "#FFCC00", "head_direction": "up", "path": [ {"x": 3, "y": 1}, {"x": 3, "y": 2}, {"x": 4, "y": 2} ] },
+        { "line_id": "l2", "color_hex": "#34C759", "head_direction": "right", "path": [ {"x": 5, "y": 4}, {"x": 4, "y": 4}, {"x": 4, "y": 3} ] },
+        { "line_id": "l3", "color_hex": "#FF3B30", "head_direction": "down", "path": [ {"x": 2, "y": 5}, {"x": 2, "y": 4}, {"x": 3, "y": 4} ] }
+      ]
+    },
+    {
+      "level_id": 9,
+      "shape_name": "The Wall",
+      "grid_width": 8, "grid_height": 8,
+      "lines": [
+        { "line_id": "w1", "color_hex": "#AF52DE", "head_direction": "up", "path": [ {"x": 5, "y": 2}, {"x": 5, "y": 3}, {"x": 5, "y": 4}, {"x": 5, "y": 5} ] },
+        { "line_id": "a1", "color_hex": "#FF3B30", "head_direction": "right", "path": [ {"x": 4, "y": 3}, {"x": 3, "y": 3} ] },
+        { "line_id": "a2", "color_hex": "#007AFF", "head_direction": "right", "path": [ {"x": 4, "y": 4}, {"x": 3, "y": 4} ] }
+      ]
+    },
+    {
+      "level_id": 10,
+      "shape_name": "Traffic Jam",
+      "grid_width": 8, "grid_height": 8,
+      "lines": [
+        { "line_id": "t1", "color_hex": "#FF3B30", "head_direction": "right", "path": [ {"x": 4, "y": 3}, {"x": 3, "y": 3}, {"x": 2, "y": 3} ] },
+        { "line_id": "t2", "color_hex": "#007AFF", "head_direction": "left", "path": [ {"x": 3, "y": 4}, {"x": 4, "y": 4}, {"x": 5, "y": 4} ] },
+        { "line_id": "t3", "color_hex": "#34C759", "head_direction": "up", "path": [ {"x": 2, "y": 2}, {"x": 2, "y": 3}, {"x": 2, "y": 4} ] },
+        { "line_id": "t4", "color_hex": "#FFCC00", "head_direction": "down", "path": [ {"x": 5, "y": 5}, {"x": 5, "y": 4}, {"x": 5, "y": 3} ] }
+      ]
+    }
+  ]
+}
